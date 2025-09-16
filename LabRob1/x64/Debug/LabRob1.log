@@ -1,0 +1,5 @@
+﻿  LabRob1.cpp
+  Rectangle.cpp
+  Создание кода...
+C:\Програмування\ООП\LR2\LabRob1\LabRob1\Rectangle.cpp(147,11): warning C4267: инициализация: преобразование из "size_t" в "int"; возможна потеря данных
+  LabRob1.vcxproj -> C:\Програмування\ООП\LR2\LabRob1\x64\Debug\LabRob1.exe
